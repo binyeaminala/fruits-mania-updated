@@ -1,0 +1,403 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Italianno&family=Roboto:wght@300;400;500;700&family=Ubuntu:wght@300;400;500;700&display=swap');
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background: linear-gradient(90deg, #38ada9, #6a89cc);
+}
+
+header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #333333;
+  height: 10vh;
+  padding: 0 2rem;
+}
+
+.heading h1 {
+  color: #ff4757;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 1.8rem;
+}
+
+ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+ul li a {
+  text-decoration: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  display: inline-block;
+  transition: 0.3s ease;
+  font-weight: 500;
+  font-family: "Ubuntu", sans-serif;
+}
+
+ul li a:hover {
+  background: #ff4757;
+  color: white;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.section-hr {
+  width: 100%;
+  height: 4px;
+  background: #ff4757;
+  border: none;
+}
+
+main {
+  min-height: 90vh;
+}
+
+section {
+  min-height: 90vh;
+
+}
+
+/* --- Hero Section --- */
+.hero-section-wrapper{
+  padding: 0;
+  margin: 0;
+}
+.hero-sec {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-slider{
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.bg-back{
+  z-index: 1;
+}
+
+.bg-front{
+  z-index: 2;
+  
+}
+
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); 
+  z-index: 3;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 4; 
+  text-align: center;
+  width: 100%;
+  max-width: 650px;
+  padding: 20px;
+}
+
+.hero-heading {
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+.hero-heading h2 {
+  font-size: 3rem;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero-heading span {
+  background: linear-gradient(135deg, #ff4757, #ff7f50);
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+}
+
+.hero-heading p {
+  font-size: 1.3rem;
+  color: #f1f2f6;
+}
+
+/* Premium Search Bar Styling */
+.search-container {
+  display: flex;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 6px;
+  border-radius: 50px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.search-input {
+  flex: 1;
+  background: none;
+  border: none;
+  outline: none;
+  padding: 12px 20px;
+  font-size: 1rem;
+  color: white;
+}
+
+.search-input::placeholder {
+  color: #ddd;
+}
+
+.search-btn {
+  background: #ff4757;
+  border: none;
+  outline: none;
+  color: white;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.search-btn:hover {
+  background: #ff6b81;
+  transform: scale(1.05);
+}
+
+/* --- CARD SECTION --- */
+section .card-heading {
+  text-align: center;
+  padding: 20px;
+  font-size: 3.5rem;
+  font-family: "Italianno", cursive;
+  color: white;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  gap: 25px;
+}
+
+.card {
+  background: linear-gradient(135deg, #4b6cb7, #182848);
+  color: white;
+  text-align: center;
+  border-radius: 15px;
+  overflow: hidden;
+  padding-bottom: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.card h3 {
+  padding: 15px 0;
+  font-size: 1.5rem;
+  font-family: "Ubuntu", sans-serif;
+  background: linear-gradient(to right, #ff4757, #ffa502);
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+}
+
+.card-img-box {
+  width: 100%;
+  padding: 0 15px;
+}
+
+section .card-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+section h5 {
+  font-size: 1.3rem;
+  margin-top: 15px;
+  font-family: "Ubuntu", sans-serif;
+  color: #ffa502;
+}
+
+/* --- CONTACT US SECTION --- */
+.main-contact {
+  font-size: 3.5rem;
+  font-family: "Italianno", cursive;
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+.contact-us-sec {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 50px;
+  padding: 20px;
+}
+
+.contact-heading {
+  color: white;
+  font-family: "Ubuntu", sans-serif;
+}
+
+.Sec-contact {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #ff4757;
+}
+
+.contact-heading p:nth-child(2),
+.contact-heading p:nth-child(3) {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.contact-link iframe {
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 3rem;
+  min-height: 70px;
+  background: #222222;
+  color: #ffffff;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 0.95rem;
+}
+
+/* --- RESPONSIVE MEDIA QUERIES --- */
+@media (max-width: 992px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    padding: 0 1.5rem;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  ul {
+    position: absolute;
+    top: 10vh;
+    left: -100%;
+    width: 100%;
+    height: 40vh;
+    background: #333333;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    transition: 0.4s ease-in-out;
+    box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+    z-index: 2000;
+  }
+
+  ul.active {
+    left: 0;
+  }
+
+  ul li a {
+    width: 200px;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .hero-heading h2 {
+    font-size: 2rem;
+  }
+
+  .hero-heading p {
+    font-size: 1rem;
+  }
+
+  .container {
+    grid-template-columns: repeat(1, 1fr);
+    padding: 15px;
+  }
+
+  section .card-img {
+    height: 200px;
+  }
+
+  .contact-us-sec {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .contact-link {
+    width: 100%;
+  }
+
+  .contact-link iframe {
+    width: 100% !important;
+    height: 300px;
+  }
+
+  footer {
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 0;
+  }
+}
